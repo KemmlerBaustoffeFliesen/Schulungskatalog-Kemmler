@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kemmler Akademie – Schulungskatalog</title>
+<meta name="claude:search" content="Schulungskatalog der Kemmler Akademie in Grün und Gelb: Schulungen mit Trainer, Zielgruppe, Kosten, maximaler Teilnehmerzahl und Buchungsregeln, filterbar nach Kategorie, Format und intern oder extern. Liste sowie Monats-, Quartals- und Jahresansicht, Online-Anmeldung und Termine für den eigenen Kalender. Schlichte Illustration mit Flipchart, Bücherstapel, Bauhelm und Mauersteinen. Auch: Seminarkatalog, Weiterbildungsprogramm, Schulungskalender.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style id="css">
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1613);--ink:light-dark(#13201b,#e9f1ed);--mut:light-dark(#5b6b64,#9db0a8);--pan:light-dark(#f2f5f3,#15211c);--pan2:light-dark(#e6eeea,#1c2b25);--line:light-dark(#d9e2dd,#27372f);--grn:light-dark(#007455,#00573f);--acc:light-dark(#007455,#5fd0a8);--tint:light-dark(#e3f1eb,#163a2e);--warn:light-dark(#b3261e,#ff8a80);--yel:#f9c623;--hd:'Inter Tight',Inter,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.1;margin:0;letter-spacing:-.01em}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin-inline:auto}.scroll{overflow-x:auto}
+.tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.cat{font-weight:600;font-size:13px;color:var(--acc)}
+.pf,.nw{font-size:13px;font-weight:600;padding:1px 9px;border-radius:999px;line-height:1.6}.pf{background:var(--yel);color:#1d1a08}.nw{background:var(--grn);color:#fff}
+.b,.tools button,.acts button,.bb button{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:0 16px;min-height:44px;font-weight:600;text-decoration:none}
+.pri{background:var(--grn)!important;border-color:var(--grn)!important;color:#fff!important}.warn{color:var(--warn)!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="shell">
+<header class="top band" id="top">
+<style>
+.top{background:var(--grn);color:#fff;padding-top:12px}
+.nv{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;max-width:1240px;margin:0 auto clamp(20px,4vw,48px)}
+.wm{display:flex;align-items:center;gap:10px;font:700 20px var(--hd);color:#fff;text-decoration:none;margin-right:auto;padding:8px 0}
+.wm i{width:14px;height:14px;border-radius:4px;background:var(--yel);display:block}
+.nl{display:flex;flex-wrap:wrap;gap:0 20px}.nl a{color:#fff;text-decoration:none;font-weight:500;padding:10px 0;opacity:.92}.nl a:hover{opacity:1;text-decoration:underline}
+.ab{display:flex;gap:8px}.ab button{border:0;border-radius:10px;padding:0 14px;min-height:44px;font-weight:600}
+#adm{background:var(--yel);color:#1d1a08}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;max-width:1240px;margin-inline:auto}
+.hero h1{font-size:clamp(36px,5vw,52px);font-weight:700}
+.int{font-size:18px;max-width:32em;margin:16px 0 24px;color:rgb(255 255 255/.88)}
+#sf{display:flex;background:#fff;border-radius:12px;padding:5px;max-width:540px}#sf:focus-within{outline:3px solid var(--yel)}
+#q{flex:1;border:0;background:transparent;color:#13201b;font-size:16px;padding:8px 12px;min-height:46px}#q:focus{outline:none}#q::placeholder{color:#6a7771}
+#sf button{border:0;border-radius:9px;background:var(--yel);color:#1d1a08;padding:0 18px;font-weight:600}
+#st{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:28px}#st b{display:block;font:700 30px/1.1 var(--hd)}#st span{font-size:14px;color:rgb(255 255 255/.78)}#st .y b{color:var(--yel)}
+.art svg{width:100%;height:auto;max-height:420px;display:block}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.art{order:-1}.art svg{max-height:200px}}
+</style>
+<nav class="nv"><a class="wm" href="#top"><i></i>Kemmler Akademie</a><div class="nl"><a href="#liste">Katalog</a><a href="#monat">Kalender</a><a href="#anmeldung">Anmeldung</a></div><div class="ab"><button type="button" id="adm" hidden>Katalog bearbeiten</button></div></nav>
+<div class="hero">
+<div>
+<h1 id="h1">Schulungskatalog 2027</h1>
+<p class="int" id="int">Alle Schulungen, Unterweisungen und Weiterbildungen an einem Ort – mit Terminen, Inhalten und Online-Anmeldung.</p>
+<form id="sf" role="search"><input id="q" type="search" placeholder="Thema, Trainer oder Zielgruppe" aria-label="Schulungen durchsuchen" autocomplete="off"><button type="submit">Suchen</button></form>
+<div id="st"></div>
+</div>
+<div class="art">
+<svg viewBox="0 0 560 440" role="img" aria-label="Illustration: Flipchart mit Hauszeichnung, Bücherstapel mit gelbem Bauhelm und Mauersteine">
+<circle cx="300" cy="215" r="200" fill="#fff" fill-opacity=".07"/>
+<ellipse cx="280" cy="402" rx="252" ry="16" fill="#00402f" fill-opacity=".35"/>
+<path d="M250 78L272 398" stroke="#00553e" stroke-width="8" stroke-linecap="round"/>
+<path d="M192 270L166 398M308 270L334 398" stroke="#e9f2ee" stroke-width="8" stroke-linecap="round"/>
+<rect x="162" y="72" width="188" height="196" rx="8" fill="#cfe2d9"/>
+<rect x="156" y="66" width="188" height="196" rx="8" fill="#fff"/>
+<rect x="146" y="56" width="208" height="18" rx="9" fill="#00553e"/>
+<path d="M196 168L244 126L292 168" fill="none" stroke="#007455" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="206" y="168" width="76" height="58" fill="none" stroke="#007455" stroke-width="6" stroke-linejoin="round"/>
+<rect x="234" y="196" width="20" height="30" fill="#007455"/>
+<path d="M194 244Q244 254 294 244" fill="none" stroke="#f9c623" stroke-width="6" stroke-linecap="round"/>
+<rect x="304" y="146" width="26" height="6" rx="3" fill="#cfe2d9"/><rect x="304" y="160" width="20" height="6" rx="3" fill="#cfe2d9"/><rect x="304" y="174" width="26" height="6" rx="3" fill="#cfe2d9"/>
+<rect x="164" y="262" width="172" height="10" rx="5" fill="#00553e"/>
+<rect x="292" y="252" width="30" height="10" rx="5" fill="#f9c623"/>
+<rect x="362" y="358" width="156" height="40" rx="5" fill="#00553e"/>
+<rect x="500" y="364" width="12" height="28" rx="2" fill="#f3f0e4"/>
+<rect x="380" y="372" width="64" height="9" rx="4.5" fill="#f9c623"/>
+<rect x="374" y="322" width="134" height="36" rx="5" fill="#f9c623"/>
+<rect x="380" y="328" width="10" height="24" rx="2" fill="#fff6d1"/>
+<rect x="440" y="322" width="12" height="36" fill="#e0ac10"/>
+<rect x="368" y="292" width="144" height="30" rx="5" fill="#fff"/>
+<rect x="496" y="297" width="10" height="20" rx="2" fill="#e3ece8"/>
+<rect x="384" y="303" width="44" height="7" rx="3.5" fill="#007455"/>
+<path d="M398 288C398 242 474 242 474 288Z" fill="#f9c623"/>
+<path d="M436 253C458 256 474 268 474 288H436Z" fill="#e8b10f"/>
+<rect x="430" y="249" width="12" height="39" rx="6" fill="#ffd95c"/>
+<rect x="384" y="282" width="104" height="10" rx="5" fill="#e0a90c"/>
+<ellipse cx="414" cy="264" rx="5" ry="10" fill="#fff" fill-opacity=".45"/>
+<g>
+<path d="M24 358h62v40h-62z" fill="#eef4f1"/><path d="M24 358l12-12h62l-12 12z" fill="#fff"/><path d="M86 358l12-12v40l-12 12z" fill="#c3d6cd"/>
+<path d="M90 358h62v40h-62z" fill="#eef4f1"/><path d="M90 358l12-12h62l-12 12z" fill="#fff"/><path d="M152 358l12-12v40l-12 12z" fill="#c3d6cd"/>
+<path d="M57 318h62v40h-62z" fill="#eef4f1"/><path d="M57 318l12-12h62l-12 12z" fill="#fff"/><path d="M119 318l12-12v40l-12 12z" fill="#c3d6cd"/>
+</g>
+</svg>
+</div>
+</div>
+</header>
+
+<main>
+<section class="band" id="katalog"><div class="in">
+<style>
+.hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:20px}.hd h2{font-size:clamp(30px,4vw,40px)}
+#cnt{color:var(--mut)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;padding:14px;background:var(--tint);border-radius:14px;align-items:center}.tools p{margin:0 8px 0 0;font-weight:600}
+.chips{display:flex;gap:8px;padding-bottom:6px}
+.chips button{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 16px;min-height:44px;font-weight:500;white-space:nowrap}
+.chips button:hover{border-color:var(--acc)}.chips button[aria-pressed=true]{background:var(--grn);border-color:var(--grn);color:#fff}.chips small{opacity:.7;margin-left:6px;font-size:13px}
+.fs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.fs select{width:auto;min-height:44px;border:1px solid var(--line);border-radius:999px;padding:0 36px 0 16px;font-size:16px;font-weight:500;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23889990' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 14px center;appearance:none;-webkit-appearance:none}
+.fs select.on{border-color:var(--grn);background-color:var(--tint)}
+.fs button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 16px;min-height:44px;font-weight:500}.fs button[aria-pressed=true]{background:var(--grn);border-color:var(--grn);color:#fff}
+.vs{display:inline-flex;background:var(--pan);border-radius:12px;padding:4px;gap:2px;margin-bottom:20px;max-width:100%;overflow-x:auto}
+.vs button{flex:none;border:0;background:none;border-radius:9px;min-height:44px;padding:0 18px;font-weight:600;color:var(--mut)}.vs button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
+.note{font-size:14px;color:var(--mut);margin:0 0 14px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:12px;text-align:left;border:0;border-radius:16px;background:var(--pan);padding:20px;transition:background .15s}.card:hover{background:var(--pan2)}
+.ti{font:600 21px/1.2 var(--hd);letter-spacing:-.01em}
+.rows{display:grid;gap:5px;font-size:15px}.r{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:10px}.r>span:first-child{color:var(--mut);font-size:14px}.lk>span:last-child{color:var(--acc);font-weight:600}
+.nx{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-weight:500}.nx b{font:600 18px var(--hd);color:var(--acc)}.nx small{display:block;color:var(--mut);font-size:14px;font-weight:400}
+.ed{align-self:flex-start;font-size:13px;font-weight:600;background:var(--ink);color:var(--bg);padding:3px 10px;border-radius:999px}
+.empty{padding:28px;background:var(--pan);border-radius:14px;text-align:center;margin:0}.empty p{margin:0 0 12px}
+.cn{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:16px}.cn b{font:600 22px var(--hd);min-width:7.5em;text-align:center}
+.nb{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-size:20px;line-height:1}
+.mg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);border-radius:12px;overflow:hidden}
+.wd{font-size:13px;color:var(--mut);padding:8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:600;background:var(--pan)}
+.dc{min-height:110px;padding:6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}.dc.em{background:var(--pan)}
+.dn{font-size:13px;font-weight:600;color:var(--mut);width:26px;height:26px;display:grid;place-items:center}.td .dn{background:var(--grn);color:#fff;border-radius:50%}
+.chip{border:0;border-radius:6px;background:var(--tint);color:var(--ink);font-size:13px;font-weight:500;text-align:left;padding:4px 7px;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;display:block;width:100%}
+.chip.cp{background:light-dark(#fdf1c7,#3a3110)}.chip:hover{outline:2px solid var(--acc)}
+.ps{opacity:.5}.ml{display:none}
+.qg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px 32px}
+.mo h3{font-size:20px;padding-bottom:8px;border-bottom:2px solid var(--ink)}.mo p{color:var(--mut);margin:10px 0}
+.ev{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:10px 2px;min-height:44px}
+.ev:hover .ei b{color:var(--acc)}.dy{flex:none;width:42px;text-align:center;font-size:13px;color:var(--mut);line-height:1.15}.dy b{display:block;font:600 24px var(--hd);color:var(--ink)}
+.ei{flex:1}.ei b{display:block;font-weight:600;line-height:1.3}.ei small{color:var(--mut);font-size:14px}
+.yg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.yt{background:var(--pan);border-radius:14px;padding:12px 16px 14px}
+.ym{display:flex;justify-content:space-between;align-items:baseline;width:100%;border:0;background:none;padding:6px 0 8px;text-align:left;border-bottom:1px solid var(--line);margin-bottom:4px;min-height:44px}
+.ym b{font:600 19px var(--hd)}.ym span{font-size:13px;color:var(--mut)}.ym.cur b{color:var(--acc)}
+.yl{display:flex;gap:8px;width:100%;border:0;background:none;text-align:left;padding:6px 0;font-size:15px;line-height:1.3}.yl:hover{color:var(--acc)}.yl span{flex:none;width:2.4em;color:var(--acc);font-weight:600}
+.yt p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+@media(max-width:700px){.wd{padding:6px 0;text-align:center}.dc{min-height:54px;padding:4px 2px;flex-direction:row;flex-wrap:wrap;justify-content:center;align-content:flex-start;gap:3px}.dn{width:100%;height:24px}.td .dn{width:24px}.dc .chip{width:7px;height:7px;padding:0;border-radius:50%;font-size:0;background:var(--grn);pointer-events:none}.dc .chip.cp{background:#c99a0e}.ml{display:block;margin-top:14px}}
+</style>
+<div class="hd"><h2>Schulungen</h2><span id="cnt"></span></div>
+<div class="tools" id="tools" hidden><p>Bearbeitungsmodus</p><button type="button" id="t-add" class="pri">Neue Schulung</button><button type="button" id="t-xl">Aus Excel einfügen</button><button type="button" id="t-set">Seitentexte und Kontakt</button><button type="button" id="t-bsp" class="warn">Beispiele löschen</button></div>
+<div class="chips scroll" id="ck"></div>
+<div class="fs">
+<select id="q-fmt" aria-label="Format"><option value="">Alle Formate</option><option>Präsenz</option><option>Online</option><option>Hybrid</option></select>
+<select id="q-kr" aria-label="Teilnehmerkreis"><option value="">Intern und extern</option><option value="intern">Für Interne</option><option value="extern">Für Externe</option></select>
+<select id="q-bu" aria-label="Buchung"><option value="">Alle Buchungsarten</option><option value="alle">Freie Anmeldung</option><option value="direktoren">Nur Direktoren</option><option value="gf">Nur Geschäftsführung</option></select>
+<select id="q-oe" aria-label="Sichtbarkeit"><option value="">Öffentlich und nicht öffentlich</option><option value="1">Nur öffentliche</option><option value="0">Nur nicht öffentliche</option></select>
+<button type="button" id="pfx" aria-pressed="false">Nur Pflicht</button><button type="button" id="nwx" aria-pressed="false">Neu</button>
+</div>
+<div class="vs" role="group" aria-label="Ansicht"><button type="button" data-view="liste">Liste</button><button type="button" data-view="monat">Monat</button><button type="button" data-view="quartal">Quartal</button><button type="button" data-view="jahr">Jahr</button></div>
+<p class="note" id="bspn" hidden>Die gezeigten Schulungen sind Beispiele und werden durch den echten Katalog ersetzt.</p>
+<div id="view"></div>
+</div></section>
+
+<section class="band ib" id="anmeldung"><div class="in">
+<style>
+.ib{background:var(--pan)}
+.an{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:start}
+.ib h3{font-size:21px;margin-bottom:12px}
+#steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
+#steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--bg);border-radius:14px;padding:16px}
+#steps li::before{content:counter(s);flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--grn);color:#fff;font:600 17px var(--hd)}
+.kt{background:var(--grn);color:#fff;border-radius:16px;padding:22px}.kt a{color:#fff}
+.ct{display:grid;gap:4px;margin:0}.ct a{overflow-wrap:anywhere}.mut{opacity:.75}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:28px}
+.who div{background:var(--bg);border-radius:14px;padding:16px;border-top:4px solid var(--line)}.who div.lk{border-top-color:var(--grn)}.who b{display:block;margin-bottom:4px}.who p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:820px){.an{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="hd"><h2>Anmeldung</h2></div>
+<div class="an">
+<div><h3>So melden Sie sich an</h3><ol id="steps"></ol></div>
+<div class="kt" id="kt"></div>
+</div>
+<div class="who"><div><b>Freie Anmeldung</b><p>Alle Interessierten können sich anmelden.</p></div><div class="lk"><b>Nur Direktoren</b><p>Diese Schulungen buchen ausschließlich Direktoren.</p></div><div class="lk"><b>Nur Geschäftsführung</b><p>Diese Schulungen bucht ausschließlich die Geschäftsführung.</p></div></div>
+</div></section>
+</main>
+
+<footer class="band ft-b">
+<style>
+.ft-b{background:var(--grn);color:#fff;padding-block:28px}.ft{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.ft .wm{margin:0}.ft p{margin:0;color:rgb(255 255 255/.85)}
+#adm2{background:none;border:1px solid rgb(255 255 255/.5);color:#fff;border-radius:10px;min-height:44px;padding:0 14px;font-weight:600}
+</style>
+<div class="in ft"><a class="wm" href="#top"><i></i>Kemmler Akademie</a><p id="stand"></p><button type="button" id="adm2" hidden>Katalog bearbeiten</button></div>
+</footer>
+
+<style>
+dialog{border:0;border-radius:18px;padding:0;width:min(720px,calc(100vw - 20px));max-height:calc(100dvh - 20px);background:var(--bg);color:var(--ink);box-shadow:0 24px 64px rgb(0 0 0/.3)}
+dialog::backdrop{background:rgb(6 20 15/.55)}
+.dlg{padding:clamp(18px,3vw,28px);display:grid;gap:14px}.dh{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.x{border:0;background:var(--pan);border-radius:10px;min-height:44px;padding:0 14px;font-weight:600}
+.dlg h2{font-size:clamp(26px,4vw,34px)}.dlg h3{font-size:19px}.lead{margin:0;font-size:17px}.dlg ul,.dlg ol{margin:6px 0 0;padding-left:1.25em}.dlg p{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:14px;margin:0;padding:16px;background:var(--pan);border-radius:14px}
+.facts dt{font-size:13px;color:var(--mut)}.facts dd{margin:0;font-weight:600}.facts .lk dd{color:var(--acc)}
+.dts{list-style:none;padding:0!important;display:grid;gap:8px}.dts li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px;padding:10px 12px;background:var(--pan);border-radius:10px}
+.cl{display:flex;flex-wrap:wrap;gap:6px}.cl a,.cl button{font-size:14px;font-weight:600;color:var(--acc);text-decoration:none;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:0 10px;min-height:36px;display:inline-flex;align-items:center}
+.reg{border-top:2px solid var(--ink);padding-top:14px;display:grid;gap:12px;justify-items:start}.reg .ct a{color:var(--acc)}.bk.lk{font-weight:600;color:var(--acc)}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}label small,.hint{font-weight:400;font-size:14px;color:var(--mut)}
+input:not([type=checkbox]),select,textarea{width:100%;font-size:16px;font-weight:400;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-height:44px}textarea{resize:vertical}
+.chk{display:flex;align-items:flex-start;gap:10px}.chk input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--grn)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:4px}.sp{flex:1}
+code{font-size:13px;overflow-wrap:anywhere}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#0f1a16;color:#fff;padding:10px max(16px,env(safe-area-inset-left,0px)) max(10px,env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;box-shadow:0 -8px 30px rgb(0 0 0/.25)}
+#bm{margin:0;font-size:15px}.bb{display:flex;flex-wrap:wrap;gap:8px}.bb button{background:transparent;color:#fff;border-color:rgb(255 255 255/.35)}
+body.editing{padding-bottom:120px}
+</style>
+
+<dialog id="dd" aria-labelledby="dd-h"><div class="dlg" id="ddb"></div></dialog>
+
+<dialog id="de" aria-labelledby="de-h"><form id="fe" class="dlg">
+<div class="dh"><h2 id="de-h">Schulung bearbeiten</h2><button type="button" class="x" data-close>Schließen</button></div>
+<label>Titel<input id="f-titel" required></label>
+<div class="two"><label>Kategorie<input id="f-kat" list="kats" required></label><label>Format<select id="f-format"><option>Präsenz</option><option>Online</option><option>Hybrid</option></select></label></div>
+<label>Termine <small>TT.MM.JJJJ, mehrere mit Komma trennen</small><input id="f-termine" autocomplete="off"><span class="hint" id="f-tinfo"></span></label>
+<div class="two"><label>Uhrzeit<input id="f-zeit" placeholder="08:30–16:00"></label><label>Dauer<input id="f-dauer" placeholder="1 Tag"></label></div>
+<label>Ort<input id="f-ort"></label>
+<div class="two"><label>Trainer/in<input id="f-ref"></label><label>Zielgruppe<input id="f-ziel"></label></div>
+<div class="two"><label>Max. Teilnehmende<input id="f-plaetze" type="number" min="0" inputmode="numeric"></label><label>Kosten pro Teilnehmer (€) <small>leer = keine Angabe, 0 = kostenfrei</small><input id="f-kosten" inputmode="decimal" autocomplete="off"></label></div>
+<div class="two"><label>Teilnehmerkreis<select id="f-kreis"><option value="intern">Intern</option><option value="extern">Extern</option><option value="beide">Intern und extern</option></select></label><label>Sichtbarkeit<select id="f-oeff"><option value="1">Öffentlich</option><option value="0">Nicht öffentlich</option></select></label></div>
+<label>Wer darf buchen?<select id="f-buchung"><option value="alle">Freie Anmeldung (alle)</option><option value="direktoren">Nur Direktoren</option><option value="gf">Nur Geschäftsführung</option></select></label>
+<label>Beschreibung<textarea id="f-text" rows="3"></textarea></label>
+<label>Inhalte <small>eine Zeile pro Punkt</small><textarea id="f-inhalte" rows="4"></textarea></label>
+<label>Anmeldelink <small>Link zum Microsoft-Forms-Formular, beginnt mit https://</small><input id="f-link" inputmode="url" placeholder="https://forms.office.com/…" autocomplete="off"><span class="hint" id="f-linfo"></span></label>
+<label class="chk"><input type="checkbox" id="f-pflicht">Pflichtschulung</label>
+<div class="acts"><button type="button" id="f-del" class="warn">Löschen</button><button type="button" id="f-dup">Duplizieren</button><span class="sp"></span><button type="button" data-close>Abbrechen</button><button type="submit" class="pri">Übernehmen</button></div>
+</form></dialog>
+<datalist id="kats"></datalist>
+
+<dialog id="ds" aria-labelledby="ds-h"><form id="fs" class="dlg">
+<div class="dh"><h2 id="ds-h">Seitentexte und Kontakt</h2><button type="button" class="x" data-close>Schließen</button></div>
+<label>Überschrift<input id="s-titel"></label>
+<label>Einleitung<textarea id="s-intro" rows="3"></textarea></label>
+<label>Anmeldeschritte <small>eine Zeile pro Schritt</small><textarea id="s-schritte" rows="4"></textarea></label>
+<label>Standard-Anmeldelink <small>gilt für alle Schulungen ohne eigenen Link, z. B. ein zentrales Microsoft-Forms-Formular</small><input id="s-link" inputmode="url" placeholder="https://forms.office.com/…" autocomplete="off"></label>
+<h3>Ansprechpartner der Akademie</h3>
+<div class="two"><label>Name<input id="s-name"></label><label>Funktion<input id="s-rolle"></label></div>
+<div class="two"><label>E-Mail<input id="s-mail" type="email"></label><label>Telefon<input id="s-tel" type="tel"></label></div>
+<div class="acts"><span class="sp"></span><button type="button" data-close>Abbrechen</button><button type="submit" class="pri">Übernehmen</button></div>
+</form></dialog>
+
+<dialog id="dx" aria-labelledby="dx-h"><form id="fx" class="dlg">
+<div class="dh"><h2 id="dx-h">Aus Excel einfügen</h2><button type="button" class="x" data-close>Schließen</button></div>
+<p>Zeilen in Excel markieren, kopieren und hier einfügen. Eine Zeile pro Schulung, Spalten in dieser Reihenfolge:</p>
+<p><code>Titel · Kategorie · Format · Termine · Uhrzeit · Dauer · Ort · Zielgruppe · Trainer/in · Max. Teilnehmende · Kosten pro Teilnehmer · Teilnehmerkreis (intern/extern/beide) · Öffentlich (ja/nein) · Buchung (alle/Direktoren/Geschäftsführung) · Pflicht (ja/nein) · Beschreibung · Inhalte (mit ; getrennt) · Anmeldelink</code></p>
+<div class="acts"><button type="button" id="x-copy">Kopfzeile für Excel kopieren</button><span class="hint" id="x-cmsg"></span></div>
+<label>Eingefügte Zeilen<textarea id="x-text" rows="7" placeholder="Zeilen aus Excel hier einfügen"></textarea><span class="hint" id="x-info"></span></label>
+<label class="chk"><input type="checkbox" id="x-rep" checked>Beispielschulungen dabei entfernen</label>
+<div class="acts"><span class="sp"></span><button type="button" data-close>Abbrechen</button><button type="submit" class="pri" id="x-go" disabled>Hinzufügen</button></div>
+</form></dialog>
+
+
+<div id="bar" hidden><p id="bm"></p><div class="bb"><button type="button" id="b-undo">Rückgängig</button><button type="button" id="b-rev">Verwerfen</button><button type="button" id="b-pub" class="pri">Veröffentlichen</button></div></div>
+</div>
+<script type="application/json" id="data">{"titel":"Schulungskatalog 2027","intro":"Alle Schulungen, Unterweisungen und Weiterbildungen an einem Ort – mit Terminen, Inhalten und Online-Anmeldung.","schritte":["Passende Schulung im Katalog auswählen.","Teilnahme mit der direkten Führungskraft abstimmen.","In der Schulung auf „Jetzt anmelden“ tippen und das Formular ausfüllen."],"link":"","kontakt":{"name":"","rolle":"","mail":"","tel":""},"stand":"2026-12-15","kurse":[
+{"id":"mauerwerk","titel":"Mauerwerk und Wandbaustoffe kompakt","kat":"Hochbau","format":"Präsenz","termine":["2027-01-19","2027-03-16"],"zeit":"08:30–16:00","dauer":"1 Tag","ort":"Tübingen, Schulungsraum Zentrale","ziel":"Verkauf Innen- und Außendienst Hochbau","ref":"Produktmanagement Hochbau","plaetze":12,"kosten":149,"kreis":"beide","oeff":true,"buchung":"alle","text":"Ziegel, Kalksandstein und Porenbeton im direkten Vergleich – damit Sie Kunden sicher beraten und Mengen richtig ermitteln.","inhalte":["Wandbaustoffe und ihre Einsatzbereiche","Wärme- und Schallschutz einfach erklärt","Mörtel, Kleber und Verarbeitung","Mengenermittlung am Praxisbeispiel"],"pflicht":false,"bsp":true},
+{"id":"kanal","titel":"Kanal- und Entwässerungssysteme","kat":"Tiefbau","format":"Präsenz","termine":["2027-02-09","2027-04-13"],"zeit":"08:30–15:30","dauer":"1 Tag","ort":"Tübingen, Lager und Ausstellung","ziel":"Verkauf Tiefbau, Lager, Tiefbauunternehmen","ref":"Produktmanagement Tiefbau","plaetze":12,"kosten":149,"kreis":"beide","oeff":true,"buchung":"alle","text":"Vom Rohr bis zum Schacht: welche Systeme es gibt, wofür sie eingesetzt werden und worauf es bei der Bestellung ankommt.","inhalte":["Rohrwerkstoffe: Kunststoff, Beton, Steinzeug","Schächte, Formteile und Zubehör","Regenwasser: Rückhaltung und Versickerung","Typische Fehler bei Bestellung und Lieferung"],"pflicht":false,"bsp":true},
+{"id":"theke","titel":"Verkaufen an der Theke","kat":"Verkauf und Beratung","format":"Präsenz","termine":["2027-01-28","2027-03-04"],"zeit":"13:00–17:00","dauer":"4 Std.","ort":"Tübingen, Zentrale","ziel":"Thekenverkauf, Azubis","ref":"Vertriebsleitung","plaetze":10,"kosten":0,"kreis":"intern","oeff":false,"buchung":"alle","text":"Kunden schnell verstehen, passend beraten und Zusatzbedarf erkennen – mit vielen Übungen aus dem Alltag an der Theke.","inhalte":["Bedarf mit wenigen Fragen klären","Zusatzverkauf ohne Druck","Preisgespräche souverän führen","Abholung und Lieferung organisieren"],"pflicht":false,"bsp":true},
+{"id":"stapler","titel":"Jährliche Unterweisung Gabelstapler","kat":"Arbeitssicherheit","format":"Präsenz","termine":["2027-01-12","2027-02-02","2027-03-02"],"zeit":"07:00–09:00","dauer":"2 Std.","ort":"Tübingen, Lager","ziel":"Alle Staplerfahrerinnen und Staplerfahrer","ref":"Fachkraft für Arbeitssicherheit","plaetze":15,"kosten":0,"kreis":"intern","oeff":false,"buchung":"alle","text":"Die jährliche Unterweisung für alle, die Stapler fahren – mit kurzem Praxis-Check am Gerät.","inhalte":["Pflichten von Fahrer und Betrieb","Standsicherheit und Lastschwerpunkt","Verkehrswege und Fußgänger im Lager","Praxis-Check am Gerät"],"pflicht":true,"bsp":true},
+{"id":"ladung","titel":"Ladungssicherung im Baustoffhandel","kat":"Arbeitssicherheit","format":"Präsenz","termine":["2027-02-23"],"zeit":"07:30–12:00","dauer":"4,5 Std.","ort":"Tübingen, Lager","ziel":"Fahrer, Lager und Verladung","ref":"Fachkraft für Arbeitssicherheit","plaetze":12,"kosten":95,"kreis":"beide","oeff":true,"buchung":"alle","text":"Paletten, Big Bags und Langgut richtig sichern – Theorie am Vormittag, danach Übung direkt am Lkw.","inhalte":["Verantwortung von Verlader und Fahrer","Zurrmittel richtig auswählen","Paletten, Big Bags und Langgut sichern","Übung am Lkw"],"pflicht":true,"bsp":true},
+{"id":"ersthelfer","titel":"Erste-Hilfe-Fortbildung","kat":"Arbeitssicherheit","format":"Präsenz","termine":["2027-03-23"],"zeit":"08:00–16:00","dauer":"1 Tag","ort":"Tübingen, Zentrale","ziel":"Betriebliche Ersthelferinnen und Ersthelfer","ref":"Externer Anbieter","plaetze":20,"kosten":0,"kreis":"intern","oeff":false,"buchung":"alle","text":"Auffrischung für alle betrieblichen Ersthelfer – praxisnah und mit vielen Übungen.","inhalte":["Notruf und Rettungskette","Wiederbelebung und Defibrillator","Wunden, Verbrennungen und Brüche","Verhalten nach Arbeitsunfällen"],"pflicht":true,"bsp":true},
+{"id":"wawi","titel":"Warenwirtschaft: Angebote und Aufträge","kat":"Software und Systeme","format":"Online","termine":["2027-01-21","2027-02-18"],"zeit":"09:00–11:00","dauer":"2 Std.","ort":"Online-Meeting","ziel":"Neue Mitarbeitende, Azubis","ref":"IT-Anwendungsbetreuung","plaetze":15,"kosten":0,"kreis":"intern","oeff":false,"buchung":"alle","text":"Der sichere Weg vom Angebot über den Auftrag bis zur Rechnung im Warenwirtschaftssystem.","inhalte":["Kunden und Artikel finden","Angebote erstellen und nachfassen","Auftrag, Lieferschein und Rechnung","Häufige Fehler vermeiden"],"pflicht":false,"bsp":true},
+{"id":"daemmung","titel":"Dämmstoffe und Energieeffizienz","kat":"Hochbau","format":"Hybrid","termine":["2027-02-25"],"zeit":"13:00–16:30","dauer":"3,5 Std.","ort":"Tübingen, Zentrale und online","ziel":"Verkauf Hochbau, Außendienst, Handwerksbetriebe","ref":"Produktmanagement Hochbau","plaetze":16,"kosten":89,"kreis":"beide","oeff":true,"buchung":"alle","text":"Welcher Dämmstoff passt wohin? Materialien, Kennwerte und die Fragen, die Kunden heute stellen.","inhalte":["Mineralwolle, EPS, XPS und Holzfaser","U-Werte verständlich erklären","Anforderungen an Bauvorhaben einordnen","Wo Kunden Infos zur Förderung finden"],"pflicht":false,"neu":"2026-12-10","bsp":true},
+{"id":"galabau","titel":"Pflaster, Platten und Gartenbau","kat":"Garten- und Landschaftsbau","format":"Präsenz","termine":["2027-03-18"],"zeit":"08:30–15:00","dauer":"1 Tag","ort":"Tübingen, Ausstellung","ziel":"Garten- und Landschaftsbauer, Verkauf","ref":"Produktmanagement Garten- und Landschaftsbau","plaetze":12,"kosten":129,"kreis":"extern","oeff":true,"buchung":"alle","text":"Betonstein oder Naturstein, Bettung, Fugen und Entwässerung – direkt an den Musterflächen erklärt.","inhalte":["Beton- und Natursteinprodukte","Unterbau, Bettung und Fugen","Flächen richtig entwässern","Rundgang Musterflächen"],"pflicht":false,"bsp":true},
+{"id":"reklamation","titel":"Reklamationen souverän bearbeiten","kat":"Verkauf und Beratung","format":"Online","termine":["2027-03-11"],"zeit":"14:00–16:00","dauer":"2 Std.","ort":"Online-Meeting","ziel":"Innendienst, Thekenverkauf","ref":"Vertriebsleitung","plaetze":12,"kosten":0,"kreis":"intern","oeff":false,"buchung":"alle","text":"Ruhig bleiben, Fakten aufnehmen, Lösung finden: ein klarer Ablauf für schwierige Kundengespräche.","inhalte":["Gesprächsführung bei Beschwerden","Gewährleistung und Kulanz unterscheiden","Lieferanten einbinden","Lösungen schriftlich festhalten"],"pflicht":false,"bsp":true},
+{"id":"azubistart","titel":"Azubi-Starttage","kat":"Ausbildung","format":"Präsenz","termine":["2027-09-01"],"zeit":"08:00–15:00","dauer":"3 Tage","ort":"Tübingen, Zentrale","ziel":"Neue Auszubildende","ref":"Ausbildungsleitung","plaetze":20,"kosten":0,"kreis":"intern","oeff":false,"buchung":"alle","text":"Die ersten Tage bei uns: Betrieb kennenlernen, Sortiment entdecken und alle wichtigen Ansprechpartner treffen.","inhalte":["Rundgang durch Zentrale, Lager und Ausstellung","Sortiment Hochbau und Tiefbau","Sicherheitsunterweisung","Berufsschule und Ausbildungsnachweis"],"pflicht":false,"bsp":true},
+{"id":"fuehrung","titel":"Führen im Team – Grundlagen","kat":"Führung","format":"Präsenz","termine":["2027-04-20"],"zeit":"09:00–17:00","dauer":"2 Tage","ort":"Tübingen, Zentrale","ziel":"Neue Team- und Standortleitungen","ref":"Personalentwicklung","plaetze":10,"kosten":390,"kreis":"intern","oeff":false,"buchung":"direktoren","text":"Vom Kollegen zur Führungskraft: Rolle, Gespräche und Delegation – mit viel Raum für eigene Fälle.","inhalte":["Die neue Rolle annehmen","Ziel- und Feedbackgespräche","Aufgaben delegieren","Konflikte im Team lösen"],"pflicht":false,"bsp":true},
+{"id":"verhandlung","titel":"Verhandlungsführung im Einkauf","kat":"Führung","format":"Präsenz","termine":["2027-05-11"],"zeit":"09:00–17:00","dauer":"1 Tag","ort":"Tübingen, Zentrale","ziel":"Einkaufsleitung, Niederlassungsleitungen","ref":"Externer Trainer","plaetze":8,"kosten":450,"kreis":"intern","oeff":false,"buchung":"gf","text":"Jahresgespräche mit Lieferanten gut vorbereiten, Spielräume erkennen und Ergebnisse sauber festhalten.","inhalte":["Vorbereitung und Zielkorridor","Argumentation und Zugeständnisse","Schwierige Situationen meistern","Ergebnisse dokumentieren"],"pflicht":false,"neu":"2026-12-12","bsp":true}
+]}</script>
+<script id="main">
+{
+const $=s=>document.querySelector(s);
+const SHELL=$('#shell').innerHTML,CSS=$('#css').textContent,MAIN=$('#main').textContent;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const META=($('meta[name="claude:search"]')||{}).content||'',TITLE=document.title;
+const HEAD=`<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(TITLE)}</title>
+<meta name="claude:search" content="${esc(META)}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">`;
+const SC='</scr'+'ipt>';
+const doc=js=>'<!DOCTYPE html>\n<html lang="de">\n<head>\n'+HEAD+'\n<style id="css">'+CSS+'</style>\n</head>\n<body>\n<div id="shell">'+SHELL+'</div>\n<script type="application/json" id="data">'+js.replace(/</g,'\\u003c')+SC+'\n<script id="main">'+MAIN+SC+'\n</body>\n</html>\n';
+
+let S;
+try{S=JSON.parse($('#data').textContent)}catch(e){S={}}
+S.kurse=S.kurse||[];S.kontakt=S.kontakt||{};S.schritte=S.schritte||[];
+S.kurse.forEach(k=>{k.kreis=k.kreis||'intern';k.oeff=!!k.oeff;k.buchung=k.buchung||'alle';if(k.kosten===undefined||k.kosten==='')k.kosten=null;k.termine=k.termine||[];k.inhalte=k.inhalte||[]});
+const PUB=JSON.stringify(S);
+const hs=s=>{let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return h};
+const p2=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate());
+const d0=new Date(),today=iso(d0),cut=iso(new Date(d0.getFullYear(),d0.getMonth(),d0.getDate()-30));
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const DF=o=>new Intl.DateTimeFormat('de-DE',o);
+const fD=s=>DF({weekday:'short',day:'numeric',month:'short'}).format(pd(s));
+const fDL=s=>DF({weekday:'short',day:'numeric',month:'short',year:'numeric'}).format(pd(s));
+const fL=s=>DF({weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(pd(s));
+const fMo=(y,m)=>DF({month:'long',year:'numeric'}).format(new Date(y,m,1));
+const fMn=m=>DF({month:'long'}).format(new Date(2027,m,1));
+const fW=s=>DF({weekday:'short'}).format(pd(s));
+const fN=s=>s.split('-').reverse().join('.');
+const fAt=s=>{const d=new Date(s);return isNaN(d)?'':DF({day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).format(d)};
+const up=k=>k.termine.filter(t=>t>=today).sort();
+const isNew=k=>!!k.neu&&k.neu>=cut;
+const nid=()=>'k'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const pT=s=>[...new Set(String(s||'').split(/[,;\n]+|\s+(?=\d)/).map(x=>x.trim()).filter(Boolean).map(x=>{let m=x.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);if(m)return[m[1],m[2],m[3]];m=x.match(/^(\d{1,2})\.(\d{1,2})\.(\d{2}|\d{4})$/);if(m)return[m[3].length==2?'20'+m[3]:m[3],m[2],m[1]];return null}).filter(r=>r&&+r[1]>=1&&+r[1]<=12&&+r[2]>=1&&+r[2]<=31).map(([y,m,d])=>y+'-'+m.padStart(2,'0')+'-'+d.padStart(2,'0')))].sort();
+const KR={intern:'Intern',extern:'Extern',beide:'Intern und extern'};
+const BU={alle:'Freie Anmeldung',direktoren:'Nur Direktoren',gf:'Nur Geschäftsführung'};
+const BUT={alle:'Alle Interessierten können sich anmelden.',direktoren:'Diese Schulung buchen ausschließlich Direktoren.',gf:'Diese Schulung bucht ausschließlich die Geschäftsführung.'};
+const BUC={direktoren:'Ich bin Direktor/in und berechtigt, diese Schulung zu buchen.',gf:'Ich gehöre zur Geschäftsführung und bin berechtigt, diese Schulung zu buchen.'};
+const eur=n=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR',minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n);
+const kt=k=>k.kosten==null?'':k.kosten===0?'Kostenfrei':eur(k.kosten)+' pro Person';
+const pK=v=>{v=String(v??'').replace(/[€\s]/g,'');if(!v)return null;if(v.includes(','))v=v.replace(/\./g,'').replace(',','.');const n=parseFloat(v);return isNaN(n)?null:Math.max(0,n)};
+
+const F={q:'',kat:'',fmt:'',kr:'',bu:'',oe:'',pf:false,nw:false};
+const VIEWS=['liste','monat','quartal','jahr'];
+let V='liste';
+let edit=false,hist=[],adminOK=false,note='',busy=false,cur=null,DL=null;
+let openId=null;
+const dirty=()=>JSON.stringify(S)!==PUB;
+const saveDraft=()=>{try{dirty()?localStorage.setItem('ka-draft',JSON.stringify({b:hs(PUB),s:S})):localStorage.removeItem('ka-draft')}catch(e){}};
+const snap=()=>{hist.push(JSON.stringify(S));if(hist.length>60)hist.shift()};
+const evs=l=>l.flatMap(k=>k.termine.map(t=>({t,k}))).sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0);
+const upEv=()=>evs(S.kurse).filter(e=>e.t>=today);
+const first=upEv()[0];
+const C=first?{y:+first.t.slice(0,4),m:+first.t.slice(5,7)-1}:{y:d0.getFullYear(),m:d0.getMonth()};
+
+try{const p=sessionStorage.getItem('ka-pend');if(p){sessionStorage.removeItem('ka-pend');if(p!==PUB)localStorage.setItem('ka-draft',JSON.stringify({b:hs(PUB),s:JSON.parse(p)}));else localStorage.removeItem('ka-draft')}}catch(e){}
+
+const cH=()=>{const c=S.kontakt;const r=[c.name&&`<b>${esc(c.name)}</b>`,c.rolle&&`<span>${esc(c.rolle)}</span>`,c.mail&&`<a href="mailto:${esc(c.mail)}">${esc(c.mail)}</a>`,c.tel&&`<a href="tel:${esc(String(c.tel).replace(/[^\d+]/g,''))}">${esc(c.tel)}</a>`].filter(Boolean);return r.length?`<p class="ct">${r.join('')}</p>`:'<p class="ct mut">Ansprechpartner noch nicht eingetragen</p>'};
+
+
+const rH=()=>{$('#h1').textContent=S.titel||'Schulungskatalog';$('#int').textContent=S.intro||'';const e=upEv(),n=S.kurse.filter(isNew).length;
+$('#st').innerHTML=`<div><b>${S.kurse.length}</b><span>Schulungen</span></div><div><b>${e.length}</b><span>Termine geplant</span></div><div class="y"><b>${e[0]?esc(fD(e[0].t)):'–'}</b><span>nächster Termin</span></div>${n?`<div><b>${n}</b><span>neu im Katalog</span></div>`:''}`};
+
+const hay=k=>[k.titel,k.kat,k.text,k.ziel,k.ort,k.ref,k.format,KR[k.kreis],BU[k.buchung],...k.inhalte].join(' ').toLowerCase();
+const fl=()=>{const ws=F.q.toLowerCase().split(/\s+/).filter(Boolean);return S.kurse.filter(k=>(!F.kat||k.kat===F.kat)&&(!F.fmt||k.format===F.fmt)&&(!F.kr||k.kreis===F.kr||k.kreis==='beide')&&(!F.bu||k.buchung===F.bu)&&(!F.oe||String(+k.oeff)===F.oe)&&(!F.pf||k.pflicht)&&(!F.nw||isNew(k))&&ws.every(w=>hay(k).includes(w)))};
+
+const card=k=>{const u=up(k);const rows=[['Trainer/in',k.ref],['Zielgruppe',k.ziel],['Teilnehmer',KR[k.kreis]+' · '+(k.oeff?'öffentlich':'nicht öffentlich')],['Buchung',BU[k.buchung]],['Kosten',[kt(k),k.plaetze?'max. '+k.plaetze+' Teilnehmende':''].filter(Boolean).join(' · ')]].filter(r=>r[1])
+return `<button class="card" type="button" data-id="${esc(k.id)}"><span class="tags"><span class="cat">${esc(k.kat)}</span>${isNew(k)?'<span class="nw">Neu</span>':''}${k.pflicht?'<span class="pf">Pflicht</span>':''}</span><span class="ti">${esc(k.titel)}</span><span class="rows">${rows.map(([a,b])=>`<span class="r${a==='Buchung'&&k.buchung!=='alle'?' lk':''}"><span>${a}</span><span>${esc(b)}</span></span>`).join('')}</span><span class="nx">${u.length?`<b>${esc(fD(u[0]))}</b>${k.zeit?' · '+esc(k.zeit):''}${u.length>1?`<small>+${u.length-1} ${u.length>2?'weitere Termine':'weiterer Termin'}</small>`:''}`:'<b>Termin auf Anfrage</b>'}<small>${esc([k.dauer,k.format,k.ort].filter(Boolean).join(' · '))}</small></span>${edit?'<span class="ed">Bearbeiten</span>':''}</button>`};
+const evRow=e=>`<button class="ev${e.t<today?' ps':''}" type="button" data-id="${esc(e.k.id)}"><span class="dy"><b>${pd(e.t).getDate()}</b>${esc(fW(e.t))}</span><span class="ei"><b>${esc(e.k.titel)}</b><small>${esc([e.k.zeit,e.k.format,e.k.ort].filter(Boolean).join(' · '))}</small></span>${e.k.pflicht?'<span class="pf">Pflicht</span>':''}</button>`;
+const nav=lab=>`<div class="cn"><button type="button" class="nb" data-nav="-1" aria-label="Zurück">‹</button><b>${esc(lab)}</b><button type="button" class="nb" data-nav="1" aria-label="Weiter">›</button><button type="button" class="b" data-nav="0">Heute</button></div>`;
+
+const vMonth=ev=>{const{y,m}=C,key=y+'-'+p2(m+1),off=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate(),me=ev.filter(e=>e.t.startsWith(key)),by={};me.forEach(e=>(by[e.t]=by[e.t]||[]).push(e));
+let c='';for(let i=0;i<off;i++)c+='<div class="dc em"></div>';
+for(let d=1;d<=n;d++){const t=key+'-'+p2(d);c+=`<div class="dc${t===today?' td':''}${t<today?' ps':''}"><span class="dn">${d}</span>${(by[t]||[]).map(e=>`<button type="button" class="chip${e.k.pflicht?' cp':''}" data-id="${esc(e.k.id)}" title="${esc(e.k.titel)}">${esc(e.k.titel)}</button>`).join('')}</div>`}
+for(let i=(7-(off+n)%7)%7;i>0;i--)c+='<div class="dc em"></div>';
+return nav(fMo(y,m))+`<div class="mg">${['Mo','Di','Mi','Do','Fr','Sa','So'].map(w=>`<div class="wd">${w}</div>`).join('')}${c}</div>`+(me.length?`<div class="ml">${me.map(evRow).join('')}</div>`:'<p class="note" style="margin-top:14px">Keine Termine in diesem Monat.</p>')};
+const vQuarter=ev=>{const q=Math.floor(C.m/3);return nav(`Q${q+1} ${C.y}`)+`<div class="qg">${[0,1,2].map(i=>{const m=q*3+i,key=C.y+'-'+p2(m+1),me=ev.filter(e=>e.t.startsWith(key));return `<section class="mo"><h3>${esc(fMn(m))}</h3>${me.length?me.map(evRow).join(''):'<p>Keine Termine</p>'}</section>`}).join('')}</div>`};
+const vYear=ev=>nav(String(C.y))+`<div class="yg">${Array.from({length:12},(_,m)=>{const key=C.y+'-'+p2(m+1),me=ev.filter(e=>e.t.startsWith(key)),cur=today.startsWith(key);return `<section class="yt"><button type="button" class="ym${cur?' cur':''}" data-m="${m}"><b>${esc(fMn(m))}</b><span>${me.length?me.length+(me.length>1?' Termine':' Termin'):'–'}</span></button>${me.slice(0,5).map(e=>`<button type="button" class="yl${e.t<today?' ps':''}" data-id="${esc(e.k.id)}"><span>${pd(e.t).getDate()}.</span>${esc(e.k.titel)}</button>`).join('')}${me.length>5?`<p>+${me.length-5} weitere</p>`:''}</section>`}).join('')}</div>`;
+
+const rV=()=>{const l=fl();
+document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===V)));
+$('#cnt').textContent=l.length===S.kurse.length?`${S.kurse.length} Schulungen`:`${l.length} von ${S.kurse.length} Schulungen`;
+$('#bspn').hidden=!S.kurse.some(k=>k.bsp);
+let h;
+if(!S.kurse.length)h=`<div class="empty"><p>Noch keine Schulungen im Katalog.</p>${edit?'<p>Über „Neue Schulung“ oder „Aus Excel einfügen“ füllen Sie ihn.</p>':''}</div>`;
+else if(!l.length)h='<div class="empty"><p>Keine Schulung passt zu Ihrer Auswahl.</p><button type="button" class="b" id="reset">Filter zurücksetzen</button></div>';
+else if(V==='liste'){const s=[...l].sort((a,b)=>{const x=up(a)[0]||'9999',y=up(b)[0]||'9999';return x<y?-1:x>y?1:String(a.titel).localeCompare(b.titel,'de')});h=`<div id="grid">${s.map(card).join('')}</div>`}
+else{const ev=evs(l);h=V==='monat'?vMonth(ev):V==='quartal'?vQuarter(ev):vYear(ev)}
+$('#view').innerHTML=h};
+
+const rFil=()=>{const kats=[...new Set(S.kurse.map(k=>k.kat))].sort((a,b)=>a.localeCompare(b,'de'));if(F.kat&&!kats.includes(F.kat))F.kat='';
+$('#kats').innerHTML=kats.map(k=>`<option value="${esc(k)}"></option>`).join('');
+$('#ck').innerHTML=[['','Alle',S.kurse.length],...kats.map(k=>[k,k,S.kurse.filter(x=>x.kat===k).length])].map(([v,l,n])=>`<button type="button" data-kat="${esc(v)}" aria-pressed="${F.kat===v}">${esc(l)}<small>${n}</small></button>`).join('');
+[['q-fmt','fmt'],['q-kr','kr'],['q-bu','bu'],['q-oe','oe']].forEach(([i,f])=>{const s=$('#'+i);s.value=F[f];s.classList.toggle('on',!!F[f])});
+$('#pfx').setAttribute('aria-pressed',String(F.pf));$('#pfx').hidden=!S.kurse.some(k=>k.pflicht);
+$('#nwx').setAttribute('aria-pressed',String(F.nw));$('#nwx').hidden=!S.kurse.some(isNew)};
+const rC=()=>{rFil();rV()};
+
+const rI=()=>{$('#steps').innerHTML=S.schritte.map(s=>`<li>${esc(s)}</li>`).join('');$('#kt').innerHTML='<h3>Ansprechpartner</h3>'+cH();$('#stand').textContent=S.stand?'Stand: '+fN(S.stand):''};
+
+const rE=()=>{document.body.classList.toggle('editing',edit);$('#adm').hidden=$('#adm2').hidden=!adminOK;$('#adm').textContent=edit?'Bearbeitung beenden':'Katalog bearbeiten';
+$('#tools').hidden=$('#bar').hidden=!edit;$('#t-bsp').hidden=!S.kurse.some(k=>k.bsp);
+const d=dirty();$('#b-undo').disabled=!hist.length||busy;$('#b-rev').disabled=!d||busy;$('#b-pub').disabled=!d||busy;
+$('#bm').textContent=note||(d?'Ungespeicherte Änderungen – nur Sie sehen sie, bis Sie veröffentlichen.':'Keine Änderungen. Tippen Sie auf eine Schulung, um sie zu bearbeiten.')};
+
+const render=()=>{rH();rC();rI();rE()};
+const changed=()=>{note='';saveDraft();render()};
+const msg=t=>{note=t;rE()};
+
+const tm=k=>{const m=String(k.zeit||'').match(/(\d{1,2})[:.](\d{2})(?:\s*(?:–|-|bis)\s*(\d{1,2})[:.](\d{2}))?/);return m?{s:p2(m[1])+m[2],e:m[3]?p2(m[3])+m[4]:p2((+m[1]+1)%24)+m[2]}:null};
+const det=k=>[k.text,k.ref&&'Trainer/in: '+k.ref].filter(Boolean).join('\n');
+const cal=(k,t)=>{const z=tm(k),d=t.replace(/-/g,''),nx=iso(new Date(pd(t).getTime()+864e5));
+if(z){const os=`${t}T${z.s.slice(0,2)}:${z.s.slice(2)}:00`,oe=`${t}T${z.e.slice(0,2)}:${z.e.slice(2)}:00`;return{all:false,gs:`${d}T${z.s}00`,ge:`${d}T${z.e}00`,g:'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:k.titel,dates:`${d}T${z.s}00/${d}T${z.e}00`,ctz:'Europe/Berlin',details:det(k),location:k.ort||''}),o:'https://outlook.office.com/calendar/0/deeplink/compose?'+new URLSearchParams({path:'/calendar/action/compose',rru:'addevent',subject:k.titel,startdt:os,enddt:oe,location:k.ort||'',body:det(k)})}}
+return{all:true,gs:d,ge:nx.replace(/-/g,''),g:'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:k.titel,dates:`${d}/${nx.replace(/-/g,'')}`,details:det(k),location:k.ort||''}),o:'https://outlook.office.com/calendar/0/deeplink/compose?'+new URLSearchParams({path:'/calendar/action/compose',rru:'addevent',subject:k.titel,startdt:t,enddt:nx,allday:'true',location:k.ort||'',body:det(k)})}};
+const icE=s=>String(s||'').replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/([,;])/g,'\\$1');
+const ics=(k,ts)=>{const st=new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Kemmler Akademie//Schulungskatalog//DE','CALSCALE:GREGORIAN'];
+ts.forEach(t=>{const c=cal(k,t);L.push('BEGIN:VEVENT','UID:'+k.id+'-'+t+'@kemmler-akademie','DTSTAMP:'+st,(c.all?'DTSTART;VALUE=DATE:':'DTSTART:')+c.gs,(c.all?'DTEND;VALUE=DATE:':'DTEND:')+c.ge,'SUMMARY:'+icE(k.titel),'LOCATION:'+icE(k.ort),'DESCRIPTION:'+icE(det(k)),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icE('Erinnerung: '+k.titel),'TRIGGER:-P1D','END:VALARM','END:VEVENT')});
+L.push('END:VCALENDAR');return L.join('\r\n')+'\r\n'};
+const fname=s=>(String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[^\w\s-]/g,'').trim().replace(/\s+/g,'-').slice(0,60)||'Schulung');
+
+const okL=u=>/^https:\/\/[^\s<>"]+$/.test(String(u||''));
+const fixL=u=>{u=String(u||'').trim();if(!u)return'';if(!/^[a-z]+:/i.test(u))u='https://'+u;return u.replace(/^http:\/\//i,'https://')};
+const regHTML=k=>{const u=up(k),l=okL(k.link)?k.link:okL(S.link)?S.link:'';
+let h=`<h3>Anmeldung</h3><p class="bk${k.buchung!=='alle'?' lk':''}">${esc(BUT[k.buchung])}</p>`;
+if(!u.length)h+='<p>Aktuell ist kein Termin geplant. Bei Interesse melden Sie sich beim Akademie-Team.</p>';
+else if(l)h+=`<a class="b pri" href="${esc(l)}" target="_blank" rel="noopener">Jetzt anmelden</a><p class="hint">Öffnet das Anmeldeformular (Microsoft Forms). Die Antworten gehen direkt an die Kemmler Akademie.</p>`;
+else h+='<p>Bitte melden Sie sich beim Akademie-Team an.</p>';
+return h+cH()};
+
+const openD=id=>{const k=S.kurse.find(x=>x.id===id);if(!k)return;openId=id;const u=up(k);
+const facts=[['Trainer/in',k.ref],['Zielgruppe',k.ziel],['Teilnehmerkreis',KR[k.kreis]],['Sichtbarkeit',k.oeff?'Öffentlich':'Nicht öffentlich'],['Buchung',BU[k.buchung],k.buchung!=='alle'],['Kosten pro Teilnehmer',kt(k)],['Max. Teilnehmende',k.plaetze||''],['Dauer',k.dauer],['Format',k.format],['Ort',k.ort]].filter(r=>r[1]!==''&&r[1]!=null);
+$('#ddb').innerHTML=`<div class="dh"><span class="tags"><span class="cat">${esc(k.kat)}</span>${isNew(k)?'<span class="nw">Neu</span>':''}${k.pflicht?'<span class="pf">Pflicht</span>':''}</span><button type="button" class="x" data-close>Schließen</button></div><h2 id="dd-h">${esc(k.titel)}</h2>${k.text?`<p class="lead">${esc(k.text)}</p>`:''}<dl class="facts">${facts.map(([a,b,lk])=>`<div${lk?' class="lk"':''}><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>${k.inhalte.length?`<div><h3>Inhalte</h3><ul>${k.inhalte.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`:''}<div><h3>Termine</h3>${u.length?`<p class="hint">Termin in den eigenen Kalender übernehmen, um erinnert zu werden.</p><ul class="dts">${u.map(t=>{const c=cal(k,t);return `<li><span>${esc(fL(t))}${k.zeit?', '+esc(k.zeit):''}</span><span class="cl"><a href="${esc(c.o)}" target="_blank" rel="noopener">Outlook</a><a href="${esc(c.g)}" target="_blank" rel="noopener">Google</a>${DL?`<button type="button" data-ics="${esc(t)}">Kalenderdatei</button>`:''}</span></li>`}).join('')}</ul>`:'<p>Termin auf Anfrage</p>'}</div><div class="reg">${regHTML(k)}</div>`;
+if(!$('#dd').open)$('#dd').showModal();try{history.replaceState(null,'','#k-'+id)}catch(e){}};
+
+const tinfo=()=>{const t=pT($('#f-termine').value),n=t.filter(x=>x>=today).length;$('#f-tinfo').textContent=t.length?`${t.length} ${t.length>1?'Termine':'Termin'} erkannt${n<t.length?`, davon ${n} in der Zukunft`:''}`:'Noch kein gültiges Datum erkannt (Format TT.MM.JJJJ)'};
+const openE=id=>{const k=S.kurse.find(x=>x.id===id)||{id:nid(),titel:'',kat:F.kat||'',format:'Präsenz',termine:[],inhalte:[],kreis:'intern',oeff:false,buchung:'alle',kosten:null};cur={id:k.id,isNew:!S.kurse.some(x=>x.id===k.id)};
+$('#de-h').textContent=cur.isNew?'Neue Schulung':'Schulung bearbeiten';
+[['f-titel','titel'],['f-kat','kat'],['f-zeit','zeit'],['f-dauer','dauer'],['f-ort','ort'],['f-ziel','ziel'],['f-ref','ref'],['f-text','text']].forEach(([i,f])=>$('#'+i).value=k[f]||'');
+$('#f-format').value=k.format||'Präsenz';$('#f-termine').value=k.termine.map(fN).join(', ');$('#f-plaetze').value=k.plaetze||'';$('#f-kosten').value=k.kosten==null?'':String(k.kosten).replace('.',',');$('#f-kreis').value=k.kreis;$('#f-oeff').value=k.oeff?'1':'0';$('#f-buchung').value=k.buchung;$('#f-inhalte').value=k.inhalte.join('\n');$('#f-link').value=k.link||'';$('#f-linfo').textContent='';$('#f-pflicht').checked=!!k.pflicht;
+$('#f-del').hidden=$('#f-dup').hidden=cur.isNew;tinfo();if($('#dd').open)$('#dd').close();$('#de').showModal()};
+
+const arm=(b,txt,fn)=>{if(b.dataset.armed){delete b.dataset.armed;b.textContent=b.dataset.t;fn();return}b.dataset.t=b.textContent;b.dataset.armed='1';b.textContent=txt;setTimeout(()=>{if(b.dataset.armed){delete b.dataset.armed;b.textContent=b.dataset.t}},4000)};
+
+const COLS=['titel','kat','format','termine','zeit','dauer','ort','ziel','ref','plaetze','kosten','kreis','oeff','buchung','pflicht','text','inhalte','link'];
+const HDR='Titel\tKategorie\tFormat\tTermine\tUhrzeit\tDauer\tOrt\tZielgruppe\tTrainer/in\tMax. Teilnehmende\tKosten pro Teilnehmer\tTeilnehmerkreis (intern/extern/beide)\tÖffentlich (ja/nein)\tBuchung (alle/Direktoren/Geschäftsführung)\tPflicht (ja/nein)\tBeschreibung\tInhalte (mit ; getrennt)\tAnmeldelink';
+const yes=s=>/^(ja|x|1|true|öffentlich|pflicht)$/i.test(String(s).trim());
+const pX=txt=>txt.split(/\r?\n/).filter(l=>l.trim()).map(l=>l.split(l.includes('\t')?'\t':';').map(c=>c.trim().replace(/^"|"$/g,''))).filter(r=>r[0]&&r[0].toLowerCase()!=='titel').map(r=>{const o={};COLS.forEach((c,i)=>o[c]=r[i]||'');return{id:nid(),titel:o.titel,kat:o.kat||'Allgemein',format:['Präsenz','Online','Hybrid'].find(f=>f.toLowerCase()===o.format.toLowerCase())||'Präsenz',termine:pT(o.termine),zeit:o.zeit,dauer:o.dauer,ort:o.ort,ziel:o.ziel,ref:o.ref,plaetze:parseInt(o.plaetze)||0,kosten:pK(o.kosten),kreis:/beide|intern.*extern|extern.*intern|\+|&/i.test(o.kreis)?'beide':/extern/i.test(o.kreis)?'extern':'intern',oeff:yes(o.oeff),buchung:/direkt/i.test(o.buchung)?'direktoren':/gesch|^gf$/i.test(o.buchung)?'gf':'alle',pflicht:yes(o.pflicht),text:o.text,inhalte:o.inhalte.split(/[;|]/).map(s=>s.trim()).filter(Boolean),link:okL(fixL(o.link))?fixL(o.link):'',neu:today}});
+
+const setEdit=on=>{edit=on;hist=[];note='';
+if(on){try{const d=JSON.parse(localStorage.getItem('ka-draft')||'null');if(d&&d.b===hs(PUB)&&JSON.stringify(d.s)!==PUB){S=d.s;note='Ihr ungespeicherter Entwurf wurde wiederhergestellt.'}}catch(e){}}
+else S=JSON.parse(PUB);
+render()};
+
+const pub=async retry=>{if(busy)return;const a=await window.claude?.use?.('artifact');if(!a){msg('Speichern ist in dieser Ansicht nicht möglich.');return}
+busy=true;msg('Wird veröffentlicht …');const js=JSON.stringify({...S,stand:today});
+try{sessionStorage.setItem('ka-pend',js)}catch(e){}
+try{await a.publish(doc(js));try{localStorage.removeItem('ka-draft')}catch(e){}msg('Veröffentlicht. Die Seite lädt gleich neu.')}
+catch(e){const c=e&&e.code;if(c==='conflict'){msg('Inzwischen gibt es eine neuere Version. Die Seite lädt neu, Ihr Entwurf bleibt erhalten.');return}
+try{sessionStorage.removeItem('ka-pend')}catch(x){}busy=false;
+if(c==='upstream_error'&&!retry){setTimeout(()=>pub(true),800+Math.random()*1200);return}
+msg(['not_writer','not_granted','consent_required','capability_disabled','capability_removed','not_declared'].includes(c)?'Nur der Admin dieser Seite kann Änderungen veröffentlichen.':c==='rate_limited'?'Gerade wurde oft veröffentlicht. Bitte kurz warten und erneut versuchen.':c==='too_large'?'Der Katalog ist zu groß zum Speichern.':'Veröffentlichen hat nicht geklappt. Bitte erneut versuchen.')}};
+
+document.addEventListener('click',e=>{const t=e.target;
+const cl=t.closest('[data-close]');if(cl){cl.closest('dialog').close();return}
+if(t.tagName==='DIALOG'){t.close();return}
+const ic=t.closest('[data-ics]');if(ic){const k=S.kurse.find(x=>x.id===openId);if(k&&DL)DL.save({filename:fname(k.titel)+'.ics',data:ics(k,[ic.dataset.ics])}).catch(()=>{});return}
+const c=t.closest('[data-id]');if(c){edit?openE(c.dataset.id):openD(c.dataset.id);return}
+const vw=t.closest('[data-view]');if(vw){setView(vw.dataset.view,false);return}
+const nv=t.closest('[data-nav]');if(nv){const d=+nv.dataset.nav;if(!d){C.y=d0.getFullYear();C.m=d0.getMonth()}else{const st=V==='monat'?1:V==='quartal'?3:12,x=C.y*12+C.m+d*st;C.y=Math.floor(x/12);C.m=x-C.y*12}rV();return}
+const ym=t.closest('[data-m]');if(ym){C.m=+ym.dataset.m;setView('monat',false);return}
+const k=t.closest('[data-kat]');if(k){F.kat=k.dataset.kat;rC();return}
+if(t.closest('#pfx')){F.pf=!F.pf;rC();return}
+if(t.closest('#nwx')){F.nw=!F.nw;rC();return}
+if(t.closest('#reset')){Object.assign(F,{q:'',kat:'',fmt:'',kr:'',bu:'',oe:'',pf:false,nw:false});$('#q').value='';rC()}});
+[['q-fmt','fmt'],['q-kr','kr'],['q-bu','bu'],['q-oe','oe']].forEach(([i,f])=>$('#'+i).addEventListener('change',e=>{F[f]=e.target.value;rC()}));
+
+const setView=(v,scroll)=>{V=VIEWS.includes(v)?v:'liste';try{history.replaceState(null,'','#'+V)}catch(e){}rV();if(scroll)$('#katalog').scrollIntoView()};
+$('#q').addEventListener('input',e=>{F.q=e.target.value;rC()});
+$('#sf').addEventListener('submit',e=>{e.preventDefault();$('#katalog').scrollIntoView()});
+$('#dd').addEventListener('close',()=>{openId=null;if(location.hash.startsWith('#k-'))try{history.replaceState(null,'','#'+V)}catch(x){}});
+const fromHash=scroll=>{const h=location.hash.slice(1);if(h.startsWith('k-'))openD(decodeURIComponent(h.slice(2)));else if(VIEWS.includes(h)){V=h;rV();if(scroll)$('#katalog').scrollIntoView()}};
+addEventListener('hashchange',()=>fromHash(true));
+
+$('#adm').addEventListener('click',()=>setEdit(!edit));
+$('#adm2').addEventListener('click',()=>{setEdit(true);$('#katalog').scrollIntoView()});
+$('#t-add').addEventListener('click',()=>openE(null));
+$('#t-bsp').addEventListener('click',e=>arm(e.currentTarget,'Wirklich alle Beispiele löschen?',()=>{snap();S.kurse=S.kurse.filter(k=>!k.bsp);changed()}));
+$('#t-set').addEventListener('click',()=>{$('#s-titel').value=S.titel||'';$('#s-intro').value=S.intro||'';$('#s-schritte').value=S.schritte.join('\n');['name','rolle','mail','tel'].forEach(f=>$('#s-'+f).value=S.kontakt[f]||'');$('#s-link').value=S.link||'';$('#ds').showModal()});
+$('#fs').addEventListener('submit',e=>{e.preventDefault();snap();const v=i=>$('#'+i).value.trim();S.titel=v('s-titel');S.intro=v('s-intro');S.schritte=$('#s-schritte').value.split('\n').map(s=>s.trim()).filter(Boolean);S.kontakt={name:v('s-name'),rolle:v('s-rolle'),mail:v('s-mail'),tel:v('s-tel')};S.link=okL(fixL(v('s-link')))?fixL(v('s-link')):'';$('#ds').close();changed()});
+$('#f-termine').addEventListener('input',tinfo);
+$('#f-link').addEventListener('input',()=>{const v=$('#f-link').value.trim();$('#f-linfo').textContent=!v?'Ohne eigenen Link gilt der Standard-Anmeldelink.':okL(fixL(v))?'Link erkannt.':'Bitte einen vollständigen Link einfügen (https://…).'});
+$('#fe').addEventListener('submit',e=>{e.preventDefault();const v=i=>$('#'+i).value.trim(),old=S.kurse.find(x=>x.id===cur.id);
+const k={id:cur.id,titel:v('f-titel'),kat:v('f-kat')||'Allgemein',format:$('#f-format').value,termine:pT(v('f-termine')),zeit:v('f-zeit'),dauer:v('f-dauer'),ort:v('f-ort'),ziel:v('f-ziel'),ref:v('f-ref'),plaetze:parseInt(v('f-plaetze'))||0,kosten:pK(v('f-kosten')),kreis:$('#f-kreis').value,oeff:$('#f-oeff').value==='1',buchung:$('#f-buchung').value,text:v('f-text'),inhalte:$('#f-inhalte').value.split('\n').map(s=>s.trim()).filter(Boolean),pflicht:$('#f-pflicht').checked,link:okL(fixL(v('f-link')))?fixL(v('f-link')):''};
+if(old?.neu)k.neu=old.neu;else if(cur.isNew)k.neu=today;
+snap();const i=S.kurse.findIndex(x=>x.id===k.id);if(i>-1)S.kurse[i]=k;else S.kurse.push(k);$('#de').close();changed()});
+$('#f-del').addEventListener('click',e=>arm(e.currentTarget,'Wirklich löschen?',()=>{snap();S.kurse=S.kurse.filter(x=>x.id!==cur.id);$('#de').close();changed()}));
+$('#f-dup').addEventListener('click',()=>{const o=S.kurse.find(x=>x.id===cur.id);if(!o)return;snap();const n={...JSON.parse(JSON.stringify(o)),id:nid(),titel:o.titel+' (Kopie)',neu:today};delete n.bsp;S.kurse.push(n);$('#de').close();changed();openE(n.id)});
+$('#t-xl').addEventListener('click',()=>{$('#x-text').value='';$('#x-info').textContent='';$('#x-cmsg').textContent='';$('#x-go').disabled=true;$('#x-rep').closest('label').hidden=!S.kurse.some(k=>k.bsp);$('#dx').showModal()});
+$('#x-text').addEventListener('input',()=>{const r=pX($('#x-text').value);$('#x-go').disabled=!r.length;$('#x-info').textContent=r.length?`${r.length} ${r.length>1?'Schulungen':'Schulung'} erkannt: ${r.slice(0,3).map(k=>k.titel).join(', ')}${r.length>3?' …':''}`:''});
+$('#x-copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(HDR);$('#x-cmsg').textContent='Kopiert – in Excel in Zeile 1 einfügen.'}catch(e){$('#x-cmsg').textContent='Kopieren nicht möglich. Bitte die Spalten oben abtippen.'}});
+$('#fx').addEventListener('submit',e=>{e.preventDefault();const r=pX($('#x-text').value);if(!r.length)return;snap();if($('#x-rep').checked)S.kurse=S.kurse.filter(k=>!k.bsp);S.kurse.push(...r);$('#dx').close();changed()});
+$('#b-undo').addEventListener('click',()=>{if(!hist.length)return;S=JSON.parse(hist.pop());changed()});
+$('#b-rev').addEventListener('click',e=>arm(e.currentTarget,'Wirklich verwerfen?',()=>{S=JSON.parse(PUB);hist=[];changed()}));
+$('#b-pub').addEventListener('click',()=>pub(false));
+
+render();fromHash(false);
+
+(async()=>{try{const u=await window.claude?.use?.('user');if(!u||!(await u.isOwner?.()))return;const a=await window.claude.use('artifact');if(!a)return;adminOK=true;rE();rV()}catch(e){}})();
+(async()=>{try{DL=await window.claude?.use?.('downloads')||null;if(DL&&openId)openD(openId)}catch(e){}})();
+}
+</script>
+</body>
+</html>
